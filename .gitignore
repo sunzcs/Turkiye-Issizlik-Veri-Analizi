@@ -1,0 +1,18 @@
+# Python çalışma dosyaları
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# Jupyter çalışma dosyaları
+.ipynb_checkpoints/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
