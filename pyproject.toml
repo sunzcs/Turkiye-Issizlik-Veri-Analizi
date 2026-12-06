@@ -1,0 +1,14 @@
+[project]
+name = "turkey-unemployment-analysis"
+version = "0.1.0"
+description = "Türkiye işsizlik oranlarının 2014-2025 dönemindeki değişimini inceleyen veri analizi projesi"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2,<3",
+    "matplotlib>=3.9,<4",
+    "seaborn>=0.13,<1",
+    "jupyter>=1.1,<2",
+]
+
+[tool.uv]
+package = false
