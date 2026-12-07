@@ -8,6 +8,7 @@ dependencies = [
     "matplotlib>=3.9,<4",
     "seaborn>=0.13,<1",
     "jupyter>=1.1,<2",
+    "streamlit>=1.50,<2",
 ]
 
 [tool.uv]

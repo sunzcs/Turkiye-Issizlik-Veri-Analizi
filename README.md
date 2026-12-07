@@ -74,6 +74,7 @@ ve yıllara göre sıralama yapılmıştır.
 - uv
 - pandas
 - Jupyter Notebook
+- Streamlit
 - matplotlib
 - seaborn
 - Git
@@ -85,6 +86,7 @@ turkey-unemployment-analysis/
 ├── data/
 ├── notebooks/
 ├── src/
+├── app.py
 ├── reports/
 │   └── figures/
 ├── README.md
@@ -124,6 +126,29 @@ baştan sona çalıştırabilirsiniz. Görsel dosyaları üretmek için:
 ```bash
 uv run python src/create_visualizations.py
 ```
+
+## Streamlit Dashboard
+
+Proje kök dizininde dashboard'u yerel olarak başlatın:
+
+```bash
+uv sync
+uv run streamlit run app.py
+```
+
+Dashboard'da yıl aralığı filtrelenebilir; genel, kadın ve erkek işsizlik
+oranları, kadın-erkek farkı ve dönem ortalamaları görüntülenebilir.
+
+### Streamlit Community Cloud'da yayımlama
+
+1. Proje değişikliklerini GitHub deposuna gönderin.
+2. [Streamlit Community Cloud](https://share.streamlit.io/) hesabınıza GitHub ile giriş yapın.
+3. **Create app** seçeneğinde bu depoyu, yayımlamak istediğiniz dalı ve ana dosya olarak `app.py` dosyasını belirtin.
+4. Python sürümü olarak `3.12` seçip **Deploy** düğmesine basın.
+
+Uygulama bağımlılıkları kök dizindeki `uv.lock` ve `requirements.txt` dosyalarında
+tanımlıdır. Yayımlama tamamlandığında Streamlit paylaşılabilir bir uygulama
+bağlantısı oluşturur.
 
 ## Sınırlılıklar
 
